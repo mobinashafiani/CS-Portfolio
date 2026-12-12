@@ -92,3 +92,26 @@ I started by reviewing what the client wanted the application to accomplish and 
 
 ## How did you approach designing software? What techniques or strategies would you use in the future to analyze and design a similar software application?
 My approach is to first understand the client's goals and requirements before thinking about technical solutions. Once I understand the problem, I break it into smaller pieces and evaluate different options before making recommendations. This project showed me the value of planning and documentation, and in the future I will continue using requirements analysis, system modeling, and design evaluation to create effective software solutions.
+
+
+# CS 305 Portfolio Reflection
+## Briefly summarize your client, Artemis Financial, and its software requirements. Who was the client? What issue did the company want you to address?
+Artemis Financial is a financial services company that wanted to improve the security of its software application. The company needed a more secure way to protect sensitive information and ensure that data could be transmitted safely between clients and servers. My role was to review the application, identify security concerns, and implement solutions that would strengthen the overall security of the system.
+
+## What did you do well when you found your client’s software security vulnerabilities? Why is it important to code securely? What value does software security add to a company’s overall well-being?
+One thing I did well was carefully reviewing the application and applying security improvements without affecting its functionality. This project showed me how important secure coding is, especially when an application handles sensitive information. Good security practices help protect customer data, reduce risks, and build trust between a company and its customers.
+
+## Which part of the vulnerability assessment was challenging or helpful to you?
+The most challenging part was understanding the results from the security scans and determining which issues should be addressed first. At the same time, it was one of the most valuable parts of the project because it helped me better understand how vulnerabilities are identified and how they can affect software security.
+
+## How did you increase layers of security? In the future, what would you use to assess vulnerabilities and decide which mitigation techniques to use?
+I improved security by implementing HTTPS, using SSL certificates, and adding SHA-256 hashing to support data integrity. I also reviewed project dependencies and used OWASP Dependency-Check to identify potential vulnerabilities. In the future, I would continue using security scanning tools, dependency analysis tools, and secure coding practices to evaluate risks and determine the best solutions.
+
+## How did you make certain the code and software application were functional and secure? After refactoring the code, how did you check to see whether you introduced new vulnerabilities?
+After making changes to the application, I rebuilt the project and tested it to make sure everything continued to work correctly. I also reran security scans and reviewed the results to verify that the security improvements were successful and that no new vulnerabilities had been introduced.
+
+## What resources, tools, or coding practices did you use that might be helpful in future assignments or tasks?
+Some of the most useful tools I used were Maven, OWASP Dependency-Check, Java security libraries, SSL certificates, and SHA-256 hashing. These resources helped me better understand secure software development and will be valuable in future projects involving application security.
+
+## Employers sometimes ask for examples of work that you have successfully completed to show your skills, knowledge, and experience. What might you show future employers from this assignment?
+I would show future employers my Practices for Secure Software Report because it demonstrates my ability to analyze security concerns, implement security improvements, and verify that software remains both functional and secure. The project also shows experience working with secure communications, hashing algorithms, vulnerability analysis, and industry security practices.
