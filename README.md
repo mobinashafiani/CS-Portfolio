@@ -55,3 +55,21 @@ Being a good team member means communicating clearly, supporting others, being o
 
 ## Key Takeaways
 This course strengthened my understanding of Agile and Scrum methodologies and how they support the software development lifecycle. I learned how user stories help define requirements, how Scrum events encourage communication and organization, and how continuous feedback leads to improvement throughout a project. One of the most valuable lessons I learned is that successful software development depends not only on technical skills but also on teamwork, communication, and adaptability. These experiences will help me contribute more effectively to future software projects and development teams.
+
+
+## CS 255 Portfolio Reflection
+# Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+The DriverPass project focused on designing a system for DriverPass, a company that helps students prepare for DMV driving tests. The company wanted a web-based system where customers could create accounts, purchase training packages, take practice tests, schedule driving lessons, and track their progress. The project required analyzing the client's needs and creating documents and diagrams that showed how the system would work.
+
+# What did you do particularly well?
+One part of this project that I feel I did well was gathering and organizing the requirements provided by the client. I was able to connect those requirements to specific system features and include them in the design documents. I also spent time developing UML diagrams that showed how users and system components interact, which helped me better understand the system as a whole.
+
+# If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+If I could revise one part of my work, I would improve some of the UML diagrams. As I learned more throughout the course, I realized there were areas where I could have added more detail or made certain relationships clearer. I think clearer diagrams would make the system easier for both technical and nontechnical audiences to understand.
+
+# How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+I started by reviewing the DriverPass interview and identifying what the different users needed from the system. Customers needed access to lessons, practice tests, and scheduling tools, while employees needed ways to manage appointments and customer information. I included those needs throughout the system design and UML diagrams. Considering user needs is important because even a well-designed system will not be successful if it does not support the people who use it every day.
+
+# How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+I approach software design by first trying to understand the problem and the goals of the client. Once I understand the requirements, I break the system into smaller pieces and use diagrams and documentation to organize my ideas. This course showed me how useful UML diagrams can be for visualizing a system before development begins. In the future, I will continue using requirements analysis, UML modeling, and careful planning to create systems that are organized and meet user needs.
+
