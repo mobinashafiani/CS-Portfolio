@@ -73,3 +73,22 @@ I started by reviewing the DriverPass interview and identifying what the differe
 # How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
 I approach software design by first trying to understand the problem and the goals of the client. Once I understand the requirements, I break the system into smaller pieces and use diagrams and documentation to organize my ideas. This course showed me how useful UML diagrams can be for visualizing a system before development begins. In the future, I will continue using requirements analysis, UML modeling, and careful planning to create systems that are organized and meet user needs.
 
+
+# CS 230 Portfolio Reflection
+## Briefly summarize The Gaming Room client and their software requirements. Who was the client? What type of software did they want you to design?
+The client for this project was The Gaming Room. They wanted to expand their game, Draw It or Lose It, from an Android-only application into a web-based application that could be used on different devices and operating systems. The goal was to create a system that could support multiple teams and players while providing a reliable and enjoyable experience for users.
+
+## What did you do particularly well in developing this documentation?
+I think I did a good job explaining the client's requirements and connecting them to the design recommendations. I also spent time comparing different operating platforms and discussing how those choices could affect the performance, security, and scalability of the application.
+
+## What about the process of working through a design document did you find helpful when developing the code?
+Creating the design document helped me think through the project before focusing on the code. It gave me a better understanding of how the different parts of the system fit together and helped me identify potential issues early. Having a clear plan made it easier to understand why certain design decisions were important.
+
+## If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+If I could make changes to one part of my work, I would spend more time expanding the evaluation and recommendation sections. Looking back, there are a few areas where I could provide more examples and explanations to better support my final recommendations.
+
+## How did you interpret the user’s needs and implement them into your software design? Why is it so important to consider the user’s needs when designing?
+I started by reviewing what the client wanted the application to accomplish and what challenges they were trying to solve. Those needs influenced my recommendations for the system architecture, operating platform, security, and scalability. Considering user needs is important because even a technically strong design will not be successful if it does not meet the expectations of the people who use it.
+
+## How did you approach designing software? What techniques or strategies would you use in the future to analyze and design a similar software application?
+My approach is to first understand the client's goals and requirements before thinking about technical solutions. Once I understand the problem, I break it into smaller pieces and evaluate different options before making recommendations. This project showed me the value of planning and documentation, and in the future I will continue using requirements analysis, system modeling, and design evaluation to create effective software solutions.
